@@ -1,7 +1,7 @@
-c2c6f3bf2de97a86c1d92505836323c6336f7666fdf475e0e03d382bb088fe90  Strata-0.2.13-offline-r1-windows-x64-cuda12-cuda13-setup.exe  1697218945
-89aa4b837fb491dd8a1f95b5d519473686eff7a9279616314c966174b9a812bd  Strata-0.2.13-offline-r1-drafts.tar  2550261760
+5cb61ff317580fef1ebecc1088061dd285ec561b41078a0a70a667671e755c18  Strata-0.2.25-offline-r1-windows-x64-cuda12-cuda13-setup.exe  1705443016
+81c140b78050235d5722500ab90a1a005e3085f0c949934aed44ffa77cdd1d59  Strata-0.2.25-offline-r1-drafts.tar  2551162880
 
 # upload pieces (a file at or under 1900 MiB is stored whole)
-c2c6f3bf2de97a86c1d92505836323c6336f7666fdf475e0e03d382bb088fe90  Strata-0.2.13-offline-r1-windows-x64-cuda12-cuda13-setup.exe  1697218945
-5ba7feb3ba9a3e99554b57505977aab894e703197ff2079199745780e8c2e401  Strata-0.2.13-offline-r1-drafts.tar.part-00  1992294400
-f48c6e1d887a82658abdb1b1918f7690571cdfb3439a9d77f7aaee5533ddc6d2  Strata-0.2.13-offline-r1-drafts.tar.part-01  557967360
+5cb61ff317580fef1ebecc1088061dd285ec561b41078a0a70a667671e755c18  Strata-0.2.25-offline-r1-windows-x64-cuda12-cuda13-setup.exe  1705443016
+155e9b13edf752ab6cb9a9db3a2d0657689502e95f5854d890adad648fe81371  Strata-0.2.25-offline-r1-drafts.tar.part-00  1992294400
+26bc6057c9e1b4fa5fe1464511e78a29f89050a210f5d9ea058db9688a21a6b1  Strata-0.2.25-offline-r1-drafts.tar.part-01  558868480
